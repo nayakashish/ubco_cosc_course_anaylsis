@@ -15,14 +15,14 @@ A **bottleneck** here is a course whose removal, failure or delay blocks other c
 
 ## Key findings
 
-- **Standard centrality measures and real bottlenecks disagree.** Counting every downstream course puts first-year MATH courses on top, but each of them is only one of several ways into COSC 111 and blocks almost nothing. Reading the AND/OR prerequisite rules gives a different ranking (Spearman ρ = 0.55 between courses blocked and betweenness, 0.39 with downstream courses).
+- **Standard centrality measures and real bottlenecks disagree.** Counting every downstream course puts first-year MATH courses on top, but each of them is only one of several ways into COSC 111 and blocks almost nothing. Reading the AND/OR prerequisite rules gives a different ranking (Spearman ρ = 0.56 between courses blocked and betweenness, 0.42 with downstream courses).
 - **COSC 121 is the biggest bottleneck.** Without it, 24 courses can no longer be taken and 7 BSc requirements can't be met, because it is the only route into COSC 211 and COSC 222. COSC 222 (19 courses), COSC 221 (8) and COSC 304 (7) come next.
 - **COSC 111 delays but doesn't block.** It has the second-highest betweenness (after COSC 121), but removing it blocks no courses. It delays 6, because students can reach COSC 121 through COSC 122 → COSC 123 instead.
 - **A few links matter more than most courses.** Removing only the link COSC 121 → COSC 222 makes 20 courses impossible, while 103 of the 150 prerequisite links can be removed without blocking anything.
 - **Prerequisite chains are short.** Taking the shortest option at each step, the longest forced chain is 4 levels (COSC 111 → COSC 121 → COSC 222 → COSC 310 → COSC 499), which is also the deepest any required course sits.
 - **Courses offered once a year cause the delays.** In a term-by-term simulation (2025-26 offerings, no Summer), a student graduates in 8 terms at 5 courses per term or 7 terms at 6. Missing COSC 304, which runs in only one Winter term, adds 1–2 terms. Missing COSC 121 adds none, because it runs every term. Under the 2022-23 offerings, COSC 310 and COSC 341 also caused delays.
 - **BSc and BA share their bottlenecks.** 10 of the 12 BA core courses are also BSc requirements, and COSC 121 breaks the most requirements in both degrees.
-- **Weighting by fail rate barely changes the rankings** (Spearman 0.98 for PageRank, 0.96 for Katz).
+- **Weighting by fail rate barely changes the rankings** (Spearman 0.99 for PageRank, 0.97 for Katz).
 
 ## Research questions
 
@@ -94,7 +94,7 @@ Prerequisites were scraped from the [UBCO calendar](https://okanagan.calendar.ub
 - every group in a **route** must be satisfied (AND)
 - different **routes** are alternative ways into a course (only COSC 111, 304 and 413 have two)
 
-The rules were checked manually against the calendar. After removing the three never-offered courses, the full network has **89 courses, 150 prerequisite links and 13 corequisite links**, with no cycles. See `README_data_files.md` for the full format.
+The rules were checked manually against the calendar. After removing the four excluded courses, the full network has **88 courses, 150 prerequisite links and 13 corequisite links**, with no cycles. See `README_data_files.md` for the full format.
 
 ### Course offerings (Workday)
 We used Workday to verify upper-year prerequisites and to record in which terms (Winter Term 1, Winter Term 2, Summer) 16 key COSC courses ran from 2021-22 to 2025-26, with Summer offerings taken from the PAIR data. 7 of the 16 courses moved term at least once. `course_offerings.csv` stores the two patterns used in RQ4: 2025-26 and the more restrictive 2022-23.
@@ -122,7 +122,7 @@ Key columns: `Avg Grade`, `Fail Rate %`, `Students`, `Students_With_Fail_Data`, 
 
 | Network | What it contains |
 |---|---|
-| N1 `full` | All 89 courses except the three never offered, prerequisite and corequisite links |
+| N1 `full` | All courses except the four excluded (88), prerequisite and corequisite links |
 | N2 `prereq_only` | N1 without corequisites |
 | N3 `cosc_only` | COSC courses only |
 | N4 `bsc`, N5 `ba` | Core networks of each degree (20 and 12 courses) |
@@ -150,9 +150,9 @@ Key columns: `Avg Grade`, `Fail Rate %`, `Students`, `Students_With_Fail_Data`, 
 - **Historical plan:** the BSc requirements follow last year's plan, not the current calendar, because we only use historical data. COSC 210, COSC 270 and DATA 311 (new requirements in the current calendar) are left out.
 - **Always satisfied:** high-school entry and year-standing requirements are treated as met. Minimum grades are not modelled.
 - **Corequisites** decide whether a course can be taken, but don't add to chain length.
-- **Never-offered courses:** COSC 223, 413 and 417 have no sections in Workday or PAIR for 2021-22 to 2025-26 and are excluded from every network, table, figure and the simulation. They are the rows with no terms in `course_offerings.csv`, and `R/data.R` filters them out when loading; the input CSV files still list them. Where one was an alternative (e.g. COSC 223 for COSC 310), only the other alternatives remain. COSC 247 requires COSC 223, so it stays in the network but can't be taken. Other courses without grade data are kept.
+- **Never-offered courses:** COSC 223, 413 and 417 have no sections in Workday or PAIR for 2021-22 to 2025-26. COSC 247 has no grade data and requires COSC 223. All four are excluded from every network, table, figure and the simulation. `R/data.R` filters them out when loading; the input CSV files still list them. Where one was an alternative (e.g. COSC 223 for COSC 310), only the other alternatives remain. Other courses without grade data are kept.
 - **Hidden small counts:** UBC hides grade counts below 6 students, so some sections have no fail count and are left out of the fail rate.
-- **Missing fail rates:** 14 of the 89 courses have no fail rate (no grade data for 2021–2025, or counts hidden). They use the median fail rate, which affects the weighted rankings in RQ6.
+- **Missing fail rates:** 13 of the 88 courses have no fail rate (no grade data for 2021–2025, or counts hidden). They use the median fail rate, which affects the weighted rankings in RQ6.
 - **Term simulation:** uses a simple scheduling rule (longest dependent chain first, up to 5 or 6 courses per term, 120 credits to graduate) and two offering patterns. Courses without offering data are assumed to run every term. Summer runs are not reported because the simulated student does not choose an optimal Summer schedule.
 - **PageRank and Katz** follow every edge, so the RQ6 rankings share the downstream measure's problem with alternative prerequisites.
 

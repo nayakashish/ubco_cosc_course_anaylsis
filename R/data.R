@@ -18,10 +18,12 @@ grades_path <- function(which) {
 }
 
 # Never offered = listed in course_offerings.csv with no terms (checked in Workday
-# and PAIR). Other courses without grade data are kept.
+# and PAIR). COSC 247 is left out too: it has no grade data and its only
+# prerequisite is COSC 223. Other courses without grade data are kept.
 never_offered_courses <- function() {
   offerings <- read_data("course_offerings.csv")
-  sort(unique(offerings$course[trimws(offerings$terms_offered) == ""]), method = "radix")
+  no_terms <- offerings$course[trimws(offerings$terms_offered) == ""]
+  sort(unique(c(no_terms, "COSC 247")), method = "radix")
 }
 
 # course -> list of routes; route -> list of groups; group -> member courses.
@@ -33,7 +35,7 @@ read_logic <- function(path, never) {
   lapply(split(rows, in_order(rows$course)), function(course) {
     unname(lapply(split(course, in_order(course$route)), function(route) {
       unname(lapply(split(route$member, in_order(route$group)), function(members) {
-        # A group left empty cannot be met (COSC 247 needs COSC 223), so the
+        # A group left empty cannot be met (its only members are excluded), so the
         # course stays in the network but is never takeable.
         unique(setdiff(members, never))
       }))

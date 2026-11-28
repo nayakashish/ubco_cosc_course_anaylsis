@@ -5,7 +5,7 @@ source("R/data.R")
 
 local({
   never <- never_offered_courses()
-  stopifnot(setequal(never, c("COSC 223", "COSC 413", "COSC 417")))
+  stopifnot(setequal(never, c("COSC 223", "COSC 247", "COSC 413", "COSC 417")))
   # Every other course must still be in the full network.
   kept <- setdiff(read_data("network_nodes.csv")$course, never)
   stopifnot(setequal(kept, V(read_graph("output/networks/N1_full.graphml", format = "graphml"))$name))

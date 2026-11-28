@@ -140,7 +140,7 @@ draw_basic_network <- function(g, plan, files = c("network_basic.png", "network_
               colour = ifelse(pos$plan, "black", "#777777"), linewidth = ifelse(pos$plan, 1.2, 0.25)) +
     geom_text(data = pos, aes(x, y, label = name), size = 2.9) +
     scale_fill_identity() +
-    labs(title = "UBCO CS prerequisite network (never-offered COSC 223, 413 and 417 left out)",
+    labs(title = "UBCO CS prerequisite network (never-offered COSC 223, 247, 413 and 417 left out)",
          subtitle = paste("Thick border = in the BSc or BA plan. Solid arrow = prerequisite (A unlocks B).",
                           "Dashed blue = corequisite. Arrows do not show AND / OR.",
                           "Top row = courses with no links."),

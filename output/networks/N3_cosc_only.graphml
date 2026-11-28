@@ -186,19 +186,6 @@
       <data key="v_offered_summer">true</data>
     </node>
     <node id="n10">
-      <data key="v_name">COSC 247</data>
-      <data key="v_title">Networks and Social Media</data>
-      <data key="v_subject">COSC</data>
-      <data key="v_group">COSC</data>
-      <data key="v_year_level">2</data>
-      <data key="v_in_bsc">false</data>
-      <data key="v_in_ba">false</data>
-      <data key="v_role">COSC course never offered 2021-2025</data>
-      <data key="v_has_grades">false</data>
-      <data key="v_offered_winter">true</data>
-      <data key="v_offered_summer">true</data>
-    </node>
-    <node id="n11">
       <data key="v_name">COSC 264</data>
       <data key="v_title">Introduction to Web Development and Databases</data>
       <data key="v_subject">COSC</data>
@@ -211,7 +198,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n12">
+    <node id="n11">
       <data key="v_name">COSC 301</data>
       <data key="v_title">Introduction to Data Analytics</data>
       <data key="v_subject">COSC</data>
@@ -228,7 +215,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n13">
+    <node id="n12">
       <data key="v_name">COSC 303</data>
       <data key="v_title">Numerical Analysis</data>
       <data key="v_subject">COSC</data>
@@ -245,7 +232,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n14">
+    <node id="n13">
       <data key="v_name">COSC 304</data>
       <data key="v_title">Introduction to Databases</data>
       <data key="v_subject">COSC</data>
@@ -262,7 +249,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n15">
+    <node id="n14">
       <data key="v_name">COSC 305</data>
       <data key="v_title">Project Management</data>
       <data key="v_subject">COSC</data>
@@ -279,7 +266,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n16">
+    <node id="n15">
       <data key="v_name">COSC 310</data>
       <data key="v_title">Software Engineering</data>
       <data key="v_subject">COSC</data>
@@ -296,7 +283,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n17">
+    <node id="n16">
       <data key="v_name">COSC 315</data>
       <data key="v_title">Introduction to Operating Systems</data>
       <data key="v_subject">COSC</data>
@@ -313,7 +300,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n18">
+    <node id="n17">
       <data key="v_name">COSC 320</data>
       <data key="v_title">Analysis of Algorithms</data>
       <data key="v_subject">COSC</data>
@@ -330,7 +317,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n19">
+    <node id="n18">
       <data key="v_name">COSC 322</data>
       <data key="v_title">Introduction to Artificial Intelligence</data>
       <data key="v_subject">COSC</data>
@@ -347,7 +334,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n20">
+    <node id="n19">
       <data key="v_name">COSC 328</data>
       <data key="v_title">Introduction to Networks</data>
       <data key="v_subject">COSC</data>
@@ -364,7 +351,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n21">
+    <node id="n20">
       <data key="v_name">COSC 329</data>
       <data key="v_title">Learning Analytics</data>
       <data key="v_subject">COSC</data>
@@ -380,7 +367,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n22">
+    <node id="n21">
       <data key="v_name">COSC 335</data>
       <data key="v_title">Introduction to Medical Imaging and Imaging Informatics</data>
       <data key="v_subject">COSC</data>
@@ -397,7 +384,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n23">
+    <node id="n22">
       <data key="v_name">COSC 341</data>
       <data key="v_title">Human Computer Interaction</data>
       <data key="v_subject">COSC</data>
@@ -414,7 +401,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n24">
+    <node id="n23">
       <data key="v_name">COSC 344</data>
       <data key="v_title">Image Processing and Applications</data>
       <data key="v_subject">COSC</data>
@@ -431,7 +418,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n25">
+    <node id="n24">
       <data key="v_name">COSC 360</data>
       <data key="v_title">Web Programming</data>
       <data key="v_subject">COSC</data>
@@ -448,7 +435,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n26">
+    <node id="n25">
       <data key="v_name">COSC 404</data>
       <data key="v_title">Database System Implementation</data>
       <data key="v_subject">COSC</data>
@@ -465,7 +452,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n27">
+    <node id="n26">
       <data key="v_name">COSC 405</data>
       <data key="v_title">Modelling and Simulation</data>
       <data key="v_subject">COSC</data>
@@ -482,7 +469,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n28">
+    <node id="n27">
       <data key="v_name">COSC 406</data>
       <data key="v_title">Numerical Optimization</data>
       <data key="v_subject">COSC</data>
@@ -499,7 +486,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n29">
+    <node id="n28">
       <data key="v_name">COSC 407</data>
       <data key="v_title">Introduction to Parallel Computing</data>
       <data key="v_subject">COSC</data>
@@ -516,7 +503,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n30">
+    <node id="n29">
       <data key="v_name">COSC 412</data>
       <data key="v_title">Mining Software Repositories</data>
       <data key="v_subject">COSC</data>
@@ -529,7 +516,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n31">
+    <node id="n30">
       <data key="v_name">COSC 414</data>
       <data key="v_title">Computer Graphics</data>
       <data key="v_subject">COSC</data>
@@ -546,7 +533,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n32">
+    <node id="n31">
       <data key="v_name">COSC 416</data>
       <data key="v_title">Special Topics in Databases</data>
       <data key="v_subject">COSC</data>
@@ -563,7 +550,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n33">
+    <node id="n32">
       <data key="v_name">COSC 419</data>
       <data key="v_title">Topics in Computer Science</data>
       <data key="v_subject">COSC</data>
@@ -580,7 +567,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n34">
+    <node id="n33">
       <data key="v_name">COSC 421</data>
       <data key="v_title">Network Science</data>
       <data key="v_subject">COSC</data>
@@ -597,7 +584,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n35">
+    <node id="n34">
       <data key="v_name">COSC 431</data>
       <data key="v_title">Special Topics in Databases, Lecture Format</data>
       <data key="v_subject">COSC</data>
@@ -610,7 +597,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n36">
+    <node id="n35">
       <data key="v_name">COSC 432</data>
       <data key="v_title">Special Topics in Databases, Lecture and Laboratory Format</data>
       <data key="v_subject">COSC</data>
@@ -623,7 +610,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n37">
+    <node id="n36">
       <data key="v_name">COSC 433</data>
       <data key="v_title">Topics in Computer Networks, Lecture Format</data>
       <data key="v_subject">COSC</data>
@@ -636,7 +623,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n38">
+    <node id="n37">
       <data key="v_name">COSC 434</data>
       <data key="v_title">Topics in Computer Networks, Lecture and Laboratory Format</data>
       <data key="v_subject">COSC</data>
@@ -649,7 +636,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n39">
+    <node id="n38">
       <data key="v_name">COSC 441</data>
       <data key="v_title">Advanced Human Computer Interaction</data>
       <data key="v_subject">COSC</data>
@@ -666,7 +653,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n40">
+    <node id="n39">
       <data key="v_name">COSC 442</data>
       <data key="v_title">Educational Game Development</data>
       <data key="v_subject">COSC</data>
@@ -679,7 +666,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n41">
+    <node id="n40">
       <data key="v_name">COSC 444</data>
       <data key="v_title">Computer Vision</data>
       <data key="v_subject">COSC</data>
@@ -696,7 +683,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n42">
+    <node id="n41">
       <data key="v_name">COSC 450</data>
       <data key="v_title">Honours Thesis Part I</data>
       <data key="v_subject">COSC</data>
@@ -709,7 +696,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n43">
+    <node id="n42">
       <data key="v_name">COSC 451</data>
       <data key="v_title">Honours Thesis Part II</data>
       <data key="v_subject">COSC</data>
@@ -722,7 +709,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">true</data>
     </node>
-    <node id="n44">
+    <node id="n43">
       <data key="v_name">COSC 490</data>
       <data key="v_title">Student-Directed Seminar</data>
       <data key="v_subject">COSC</data>
@@ -739,7 +726,7 @@
       <data key="v_offered_winter">true</data>
       <data key="v_offered_summer">false</data>
     </node>
-    <node id="n45">
+    <node id="n44">
       <data key="v_name">COSC 499</data>
       <data key="v_title">Capstone Software Engineering Project</data>
       <data key="v_subject">COSC</data>
@@ -786,35 +773,45 @@
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n3" target="n11">
+    <edge source="n3" target="n10">
+      <data key="e_relation">prereq</data>
+      <data key="e_route">1</data>
+      <data key="e_alternatives">1</data>
+    </edge>
+    <edge source="n1" target="n12">
+      <data key="e_relation">prereq</data>
+      <data key="e_route">1</data>
+      <data key="e_alternatives">2</data>
+    </edge>
+    <edge source="n9" target="n13">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
     <edge source="n1" target="n13">
       <data key="e_relation">prereq</data>
-      <data key="e_route">1</data>
-      <data key="e_alternatives">2</data>
+      <data key="e_route">2</data>
+      <data key="e_alternatives">3</data>
     </edge>
-    <edge source="n9" target="n14">
+    <edge source="n3" target="n13">
+      <data key="e_relation">prereq</data>
+      <data key="e_route">2</data>
+      <data key="e_alternatives">3</data>
+    </edge>
+    <edge source="n5" target="n13">
+      <data key="e_relation">prereq</data>
+      <data key="e_route">2</data>
+      <data key="e_alternatives">3</data>
+    </edge>
+    <edge source="n9" target="n15">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n1" target="n14">
+    <edge source="n8" target="n16">
       <data key="e_relation">prereq</data>
-      <data key="e_route">2</data>
-      <data key="e_alternatives">3</data>
-    </edge>
-    <edge source="n3" target="n14">
-      <data key="e_relation">prereq</data>
-      <data key="e_route">2</data>
-      <data key="e_alternatives">3</data>
-    </edge>
-    <edge source="n5" target="n14">
-      <data key="e_relation">prereq</data>
-      <data key="e_route">2</data>
-      <data key="e_alternatives">3</data>
+      <data key="e_route">1</data>
+      <data key="e_alternatives">1</data>
     </edge>
     <edge source="n9" target="n16">
       <data key="e_relation">prereq</data>
@@ -841,17 +838,12 @@
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n8" target="n19">
+    <edge source="n7" target="n19">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
     <edge source="n9" target="n19">
-      <data key="e_relation">prereq</data>
-      <data key="e_route">1</data>
-      <data key="e_alternatives">1</data>
-    </edge>
-    <edge source="n7" target="n20">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
@@ -866,122 +858,127 @@
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n9" target="n22">
-      <data key="e_relation">prereq</data>
-      <data key="e_route">1</data>
-      <data key="e_alternatives">1</data>
-    </edge>
-    <edge source="n1" target="n23">
+    <edge source="n1" target="n22">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">4</data>
     </edge>
-    <edge source="n3" target="n23">
+    <edge source="n3" target="n22">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">4</data>
     </edge>
-    <edge source="n5" target="n23">
+    <edge source="n5" target="n22">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">4</data>
     </edge>
-    <edge source="n9" target="n24">
+    <edge source="n9" target="n23">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n3" target="n25">
+    <edge source="n3" target="n24">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n14" target="n25">
+    <edge source="n13" target="n24">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n14" target="n26">
+    <edge source="n13" target="n25">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n8" target="n27">
+    <edge source="n8" target="n26">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n9" target="n27">
+    <edge source="n9" target="n26">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n9" target="n29">
+    <edge source="n9" target="n28">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n16" target="n30">
+    <edge source="n15" target="n29">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n8" target="n31">
+    <edge source="n8" target="n30">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n9" target="n31">
+    <edge source="n9" target="n30">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n14" target="n32">
+    <edge source="n13" target="n31">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n8" target="n34">
+    <edge source="n8" target="n33">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n9" target="n34">
+    <edge source="n9" target="n33">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n14" target="n35">
+    <edge source="n13" target="n34">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n14" target="n36">
+    <edge source="n13" target="n35">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n17" target="n37">
+    <edge source="n16" target="n36">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n20" target="n37">
+    <edge source="n19" target="n36">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n17" target="n38">
+    <edge source="n16" target="n37">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n20" target="n38">
+    <edge source="n19" target="n37">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n23" target="n39">
+    <edge source="n22" target="n38">
+      <data key="e_relation">prereq</data>
+      <data key="e_route">1</data>
+      <data key="e_alternatives">1</data>
+    </edge>
+    <edge source="n22" target="n39">
+      <data key="e_relation">prereq</data>
+      <data key="e_route">1</data>
+      <data key="e_alternatives">1</data>
+    </edge>
+    <edge source="n15" target="n39">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
@@ -991,32 +988,22 @@
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n16" target="n40">
+    <edge source="n41" target="n42">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n24" target="n41">
+    <edge source="n13" target="n44">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n42" target="n43">
+    <edge source="n15" target="n44">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n14" target="n45">
-      <data key="e_relation">prereq</data>
-      <data key="e_route">1</data>
-      <data key="e_alternatives">1</data>
-    </edge>
-    <edge source="n16" target="n45">
-      <data key="e_relation">prereq</data>
-      <data key="e_route">1</data>
-      <data key="e_alternatives">1</data>
-    </edge>
-    <edge source="n23" target="n45">
+    <edge source="n22" target="n44">
       <data key="e_relation">prereq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
@@ -1036,12 +1023,12 @@
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n14" target="n12">
+    <edge source="n13" target="n11">
       <data key="e_relation">coreq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
     </edge>
-    <edge source="n16" target="n15">
+    <edge source="n15" target="n14">
       <data key="e_relation">coreq</data>
       <data key="e_route">1</data>
       <data key="e_alternatives">1</data>
