@@ -10,7 +10,7 @@ Rules used: "one of A, B, C" (with or without the word "or") = A OR B OR C. "All
 
 | Part of the file | Courses | Calendar text comes from | Status |
 |---|---|---|---|
-| Top of file | 40 COSC courses | `courses.csv` (scraped) | 40 reviewed so far |
+| Top of file | 40 COSC courses | `courses.csv` (scraped) | 20 reviewed so far |
 | NEW SECTION 1 | MATH, STAT, DATA, PHYS, APSC, COSC 114 | text pasted by the team | not reviewed |
 | NEW SECTION 2 | ENGL 203, CORH 203, APSC 201, PHIL 331 | text pasted by the team | not reviewed |
 | NEW SECTION 3 | corequisites (9 courses) | `courses.csv` and pasted text | not reviewed |
