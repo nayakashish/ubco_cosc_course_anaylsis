@@ -35,7 +35,7 @@ COSC 111, 121, 123, 211, 221, 222, 304, 310, 320, 341, 499, MATH 100, 101, 103, 
 
 ## 4. Decisions to confirm
 
-1. **BSc core network** = the computer-science side only (20 courses, 32 edges including corequesites); the English/CORH/APSC 176 and 201 courses stay out of the centrality and bottleneck metrics. 
+1. **BSc core network** = the computer-science side only (20 courses, 32 edges including corequisites); the English/CORH/APSC 176 and 201 courses stay out of the centrality and bottleneck metrics. 
 2. **COSC 210, COSC 270 and DATA 311 are deleted** from the network (requirements in the current calendar but not in last year's plan). Electives are always kept, including COSC 412, 442 and the others that only appear in the current calendar's concentration lists.
 3. **COSC 445** is excluded; COSC 344 is used instead.
 4. **Corequisites** are a separate edge type: they affect whether a course can be taken and the scheduler, but not chain length.
