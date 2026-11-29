@@ -15,14 +15,14 @@ A **bottleneck** here is a course whose removal, failure or delay blocks other c
 
 ## Key findings
 
-- **Standard centrality measures and real bottlenecks disagree.** Counting every downstream course puts first-year MATH courses on top, but each of them is only one of several ways into COSC 111 and blocks almost nothing. Reading the AND/OR prerequisite rules gives a different ranking (Spearman ρ = 0.56 between courses blocked and betweenness, 0.42 with downstream courses).
+- **Standard centrality measures and real bottlenecks disagree.** Counting every downstream course puts first-year MATH courses on top, but each of them is only one of several ways into COSC 111 and blocks almost nothing. Reading the AND/OR prerequisite rules gives a different ranking (Spearman ρ = 0.55 between courses blocked and betweenness, 0.39 with downstream courses).
 - **COSC 121 is the biggest bottleneck.** Without it, 24 courses can no longer be taken and 7 BSc requirements can't be met, because it is the only route into COSC 211 and COSC 222. COSC 222 (19 courses), COSC 221 (8) and COSC 304 (7) come next.
 - **COSC 111 delays but doesn't block.** It has the second-highest betweenness (after COSC 121), but removing it blocks no courses. It delays 6, because students can reach COSC 121 through COSC 122 → COSC 123 instead.
 - **A few links matter more than most courses.** Removing only the link COSC 121 → COSC 222 makes 20 courses impossible, while 103 of the 150 prerequisite links can be removed without blocking anything.
 - **Prerequisite chains are short.** Taking the shortest option at each step, the longest forced chain is 4 levels (COSC 111 → COSC 121 → COSC 222 → COSC 310 → COSC 499), which is also the deepest any required course sits.
-- **Courses offered once a year cause the delays.** In a term-by-term simulation (2025-26 offerings, no Summer), a student graduates in 8 terms at 5 courses per term or 7 terms at 6. Missing COSC 304, which runs in only one Winter term, adds 1–2 terms. Missing COSC 121 adds none, because it runs every term. Under the 2022-23 offerings, COSC 310 and COSC 341 also caused delays.
+- **Courses offered once a year cause the delays.** In a term-by-term simulation (2025-26 offerings, no Summer), a student graduates in 8 terms at 5 courses per term or 7 terms at 6. Missing COSC 304, which runs in only one Winter term, adds 1–2 terms. Missing COSC 121 adds none, because a delay in first year is absorbed before the third-year courses that set graduation time. Under the 2022-23 offerings, COSC 310 and COSC 341 also caused delays.
 - **BSc and BA share their bottlenecks.** 10 of the 12 BA core courses are also BSc requirements, and COSC 121 breaks the most requirements in both degrees.
-- **Weighting by fail rate barely changes the rankings** (Spearman 0.99 for PageRank, 0.97 for Katz).
+- **Weighting by fail rate barely changes the rankings** (Spearman 0.98 for PageRank, 0.96 for Katz).
 
 ## Research questions
 
@@ -63,7 +63,7 @@ The final report (Springer format) presents the full methods and results for eac
 | `README_data_files.md` | Detailed guide to the prerequisite and degree data files |
 | `REVIEW_CHECKLIST.md` | Calendar checks and modelling decisions made during the project |
 
-The analysis was first written in Python (only the scraper still is); that version is on the `python-analysis-backup` branch.
+The analysis was first written in Python (only the scraper still is); the R code in this repository replaced it
 
 ## How to run
 
@@ -86,13 +86,13 @@ The scraper also writes `output/edges.csv` and a GraphML file that treat every "
 
 ## Data
 
-All data was collected in October 2026.
+All data was collected in October and November 2026.
 
 ### Prerequisites and degree requirements
 Prerequisites were scraped from the [UBCO calendar](https://okanagan.calendar.ubc.ca/course-descriptions/subject/cosco) for 79 COSC courses and then rewritten as AND/OR rules for 66 courses across COSC, MATH, STAT, DATA, PHYS, APSC, ENGL, CORH and PHIL. In `prereq_groups.csv`:
 - courses in the same **group** are alternatives (OR)
 - every group in a **route** must be satisfied (AND)
-- different **routes** are alternative ways into a course (only COSC 111, 304 and 413 have two)
+- different **routes** are alternative ways into a course (only COSC 111, 304 have two in the analysed network; COSC 413 also has two but is excluded)
 
 The rules were checked manually against the calendar. After removing the four excluded courses, the full network has **88 courses, 150 prerequisite links and 13 corequisite links**, with no cycles. See `README_data_files.md` for the full format.
 
@@ -179,7 +179,9 @@ Ashish Nayak, Ivan Medellin, Gamuchirai Mhere and Muhammad Aliyan
 
 - DonneyF (2026) *ubc-pair-grade-data: UBC PAIR grade distribution data*. GitHub. https://github.com/DonneyF/ubc-pair-grade-data. Accessed 19 Oct 2026.
 - Slim A, Kozlick J, Heileman GL, Wigdahl J, Abdallah CT (2014) Network analysis of university courses. In: *Proceedings of the 23rd International Conference on World Wide Web*. ACM, New York, pp 713–718. https://doi.org/10.1145/2567948.2579360
+- Heileman GL, Abdallah CT, Slim A, Hickman M (2018) Curricular analytics: a framework for quantifying the impact of curricular reforms and pedagogical innovations. arXiv:1811.09676. https://arxiv.org/abs/1811.09676
 - Stavrinides P, Zuev KM (2023) Course-prerequisite networks for analyzing and understanding academic curricula. *Appl Netw Sci* 8(1):19. https://doi.org/10.1007/s41109-023-00543-w
 - University of British Columbia (2026) *Okanagan Academic Calendar: Computer Science (BA and BSc)*. Accessed 19 Oct 2026.
 - University of South Carolina (n.d.) *Curricular analytics: academic advising*. https://sc.edu/about/offices_and_divisions/advising/university_advising_center/curricular_analytics/. Accessed 25 Nov 2026.
+- University of British Columbia (2026) *Workday Student: course section listings, 2021-22 to 2025-26*. Accessed Oct/Nov 2026.
 - Zuev KM, Stavrinides P (2025) Breadth, depth, and flux of course-prerequisite networks. *Netw Sci* 13:e17. https://doi.org/10.1017/nws.2025.10013
