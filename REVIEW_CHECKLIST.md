@@ -1,6 +1,6 @@
 # Review checklist: what to check, where, and against what
 
-Last updated: 2026-10-28. Read `README_data_files.md` first for how each file is organized.
+Last updated: 2026-11-28. Read `README_data_files.md` first for how each file is organized.
 
 ## 1. Prerequisite formulas: `prereq_groups_readable.txt` (66 courses)
 
