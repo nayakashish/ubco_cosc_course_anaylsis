@@ -92,7 +92,7 @@ All data was collected in October and November 2026.
 Prerequisites were scraped from the [UBCO calendar](https://okanagan.calendar.ubc.ca/course-descriptions/subject/cosco) for 79 COSC courses and then rewritten as AND/OR rules for 66 courses across COSC, MATH, STAT, DATA, PHYS, APSC, ENGL, CORH and PHIL. In `prereq_groups.csv`:
 - courses in the same **group** are alternatives (OR)
 - every group in a **route** must be satisfied (AND)
-- different **routes** are alternative ways into a course (only COSC 111, 304 have two in the analysed network; COSC 413 also has two but is excluded)
+- different **routes** are alternative ways into a course (only COSC 111, and 304 have two in the analysed network; COSC 413 also has two but is excluded)
 
 The rules were checked manually against the calendar. After removing the four excluded courses, the full network has **88 courses, 150 prerequisite links and 13 corequisite links**, with no cycles. See `README_data_files.md` for the full format.
 
