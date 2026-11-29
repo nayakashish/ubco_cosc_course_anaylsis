@@ -25,7 +25,7 @@ Columns: `course, route, group, member, note`.
 
 - Members in the same **group** are alternatives (OR).
 - Different groups in the same **route** must all be satisfied (AND).
-- Different **routes** are alternative ways to unlock the course (OR). Only COSC 111, 304 and 413 have two routes.
+- Different **routes** are alternative ways to unlock the course (OR). Only COSC 111, 304 and 413 have two routes in the input file; 413 is excluded from the analysis.
 - Every member gives an edge `member -> course`, except the special tokens below.
 - `HS_ENTRY` (high-school courses) and `STANDING_3` / `STANDING_4` (year standing) are treated as always satisfied and give no edge.
 - Calendar wording: "one of A, B, C" (with or without the word "or") means A OR B OR C. "All of" and "and" mean AND.
@@ -68,7 +68,7 @@ Columns: `program, req_id, kind, options, pick, credits, note`.
 BIOL 116/117, CHEM 121 and EESC 111 (current-calendar requirement choices) were never in the network files; they are not in the BSc requirement list and the `In BSc` flag of the PAIR file is ignored.
 
 Effects to check:
-- **COSC 310** is now `STANDING_3 AND (COSC 222 OR COSC 223)`: route (a) needed COSC 210 and was dropped.
+- **COSC 310** is now `STANDING_3 AND (COSC 222 OR COSC 223)`: route (a) needed COSC 210 and was dropped. In the analysed network COSC 223 is excluded, so only COSC 222 remains.
 - **COSC 344** now needs COSC 222 (COSC 210 was an alternative) and **COSC 407** needs only COSC 222, so COSC 222 is the only gate to both.
 - **COSC 412** no longer requires DATA 311 (it now needs only COSC 310). COSC 412 was never offered in 2021-2025, so it does not affect results that use offering data.
 
@@ -82,7 +82,7 @@ Effects to check:
 
 ## Known data issues
 
-- 15 network courses have no grade data: COSC 114, 150, 223, 247, 264, 412, 413, 417, 431, 432, 433, 434, 442, 450, 451. COSC 329 has grades but no fail rate.
+- 15 network courses have no grade data: COSC 114, 150, 223, 247, 264, 412, 413, 417, 431, 432, 433, 434, 442, 450, 451. COSC 329 has grades but no fail rate. COSC 223, 247, 413 and 417 are excluded from the analysis, leaving 11 of these; with ENGL 113 and COSC 329 that gives the 13 courses without a fail rate.
 - ENGL 113 is in the BSc English list but has no grade data and never appears in the 2021-2025 section data. A manual check of past Workday listings also found no sections of it at UBCO, so it is treated as not offered.
 - BSc core, computer-science side: 19 courses and 30 edges in 4 connected components (PHYS 111, PHYS 112 and STAT 205 have no edge to another core course). Including the English/CORH/APSC 176 and 201 courses from the English choice gives 32 courses and 49 edges in 5 components.
 - Fail rates cover only students with fail data (`Students_With_Fail_Data` is below `Students` for 11 of the 43 required courses).
