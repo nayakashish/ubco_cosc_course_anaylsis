@@ -1,6 +1,6 @@
 # Review checklist: what to check, where, and against what
 
-Last updated: 2026-10-27. Read `README_data_files.md` first for how each file is organized.
+Last updated: 2026-10-28. Read `README_data_files.md` first for how each file is organized.
 
 ## 1. Prerequisite formulas: `prereq_groups_readable.txt` (66 courses)
 
@@ -10,12 +10,12 @@ Rules used: "one of A, B, C" (with or without the word "or") = A OR B OR C. "All
 
 | Part of the file | Courses | Calendar text comes from | Status |
 |---|---|---|---|
-| Top of file | 40 COSC courses | `courses.csv` (scraped) | 10 reviewed so far |
+| Top of file | 40 COSC courses | `courses.csv` (scraped) | 40 reviewed so far |
 | NEW SECTION 1 | MATH, STAT, DATA, PHYS, APSC, COSC 114 | text pasted by the team | not reviewed |
 | NEW SECTION 2 | ENGL 203, CORH 203, APSC 201, PHIL 331 | text pasted by the team | not reviewed |
 | NEW SECTION 3 | corequisites (9 courses) | `courses.csv` and pasted text | not reviewed |
 
-Worth reading closely (mixed AND/OR): COSC 223, 303, 304, 310, 320, 329, 335, 341, 344, 406, 414, 421. The four courses with two routes: COSC 111, 304, 310, 413.
+Worth reading closely (mixed AND/OR): COSC 223, 303, 304, 310, 320, 329, 335, 341, 344, 406, 414, 421. The courses with two routes: COSC 111, 304, 413.
 
 Specific points:
 - **Formulas changed by the deletions of COSC 210, COSC 270 and DATA 311:** COSC 310, 344, 407 and 412. Read the `note:` line under each one and confirm the result is acceptable (COSC 222 becomes the only gate to COSC 344 and 407).
@@ -35,7 +35,7 @@ COSC 111, 121, 123, 211, 221, 222, 304, 310, 320, 341, 499, MATH 100, 101, 103, 
 
 ## 4. Decisions to confirm
 
-1. **BSc core network** = the computer-science side only (19 courses, 30 edges); the English/CORH/APSC 176 and 201 courses stay out of the centrality and bottleneck metrics. Including them would give 32 courses and 49 edges.
+1. **BSc core network** = the computer-science side only (20 courses, 32 edges including corequesites); the English/CORH/APSC 176 and 201 courses stay out of the centrality and bottleneck metrics. 
 2. **COSC 210, COSC 270 and DATA 311 are deleted** from the network (requirements in the current calendar but not in last year's plan). Electives are always kept, including COSC 412, 442 and the others that only appear in the current calendar's concentration lists.
 3. **COSC 445** is excluded; COSC 344 is used instead.
 4. **Corequisites** are a separate edge type: they affect whether a course can be taken and the scheduler, but not chain length.
@@ -53,7 +53,7 @@ These counts describe the input files, before never-offered courses are filtered
 - Prerequisite graph: 82 courses, 160 edges, no cycles. Adding the 13 corequisite edges (85 courses in total) still gives no cycles.
 - No trace of COSC 210, COSC 270, DATA 311, APSC 254, BIOL 202 or PSYO 373 is left in the network.
 - Every course in the BSc plan has prerequisite data, and so does everything behind it.
-- BSc and BA credit totals: 120 each. Core networks: BSc 19 courses and 30 edges; BA 10 courses and 17 edges.
+- BSc and BA credit totals: 120 each. Core networks: BSc 20 courses and 32 edges; BA 12 courses and 17 edges.
 
 ## 6. Still not modeled or missing
 
